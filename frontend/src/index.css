@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn-3d {
+  @apply relative transform transition-transform duration-100 active:translate-y-1;
+}
+
+.btn-3d:before {
+  content: '';
+  @apply absolute inset-0 rounded border-b-4 border-black opacity-30;
+  transform: translateY(4px);
+}
+
+.btn-submit {
+  @apply btn-3d bg-blue-500 text-white px-4 py-2 rounded;
+}
+
+.btn-edit {
+  @apply btn-3d bg-yellow-500 text-white px-3 py-1 rounded;
+}
+
+.btn-delete {
+  @apply btn-3d bg-red-500 text-white px-3 py-1 rounded;
+}

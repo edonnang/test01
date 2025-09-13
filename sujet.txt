@@ -1,0 +1,7 @@
+merci de créer une application todolist.
+caractéristiques:
+- possibilités de mise à jour des taches (modif,suppression,creation)
+- inclure la saisie des dates via un calendrier
+- utilisation des frameworks modernes (tailwind, nodejs)
+- l'interface doit utiliser une charte graphique professionnelle et agréable
+- les boutons doivent avoir un aspect 3D
